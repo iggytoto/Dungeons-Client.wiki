@@ -1,13 +1,13 @@
 # Human warrior
 Armored unit that equipped with a two-handed longsword. Mainly specializes to soak damage or deal it based on equipment configuration. Balances between DPS and TANK.
 ## Base stats
-HP: 100
-MS: 6
-ARM: 15%
-MR: 0%
-AS: 1
-AR: 2
-DMG: 50
+* HP: 100
+* MS: 6
+* ARM: 15%
+* MR: 0%
+* AS: 1
+* AR: 2
+* DMG: 50
 ## Equipment table
 Human warrior equipment table is based on two pillars: offence and defence. Player can spend up to 6 points in human warrior upgrades.
 ### Defence
@@ -22,3 +22,21 @@ Human warrior equipment table is based on two pillars: offence and defence. Play
 - Level 3: +75%AS, +.12AR, +20DMG
 - Level 4: +80%AS, +.125AR, +25DMG
 - Level 5: +82.5%AS, +.125AR, +30DMG
+## Skill
+### Whirlwind
+Warrior spins his sword around in spin-to-win fashion receives bonuses based on equipment and damages all enemies in radius of AR. Bonuses are described next based on equipment levels:
+(Defence level, Offence level)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+(1,1)
+## Equipment override
