@@ -3,4 +3,4 @@
 - [Warrior](https://github.com/iggytoto/Dungeons-Client/wiki/Humans-:-Unit-:-Warrior)
 - Spearman
 - Cleric
-- Archer
+- [Archer](https://github.com/iggytoto/Dungeons-Client/wiki/Humans-:-Unit-:-Archer)
