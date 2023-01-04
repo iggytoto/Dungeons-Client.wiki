@@ -34,24 +34,24 @@ Spins on duration of seconds, damages all enemies in radius of AR on value of DM
 * (0,3) -> 6 seconds duration
 * (0,4) -> 7 seconds duration
 * (0,5) -> 8 seconds duration
-* (1,0) -> 4 seconds duration
-* (1,1) -> 5 seconds duration
-* (1,2) -> 6 seconds duration
-* (1,3) -> 7 seconds duration
-* (1,4) -> 8 seconds duration
-* (1,5) -> 9 seconds duration
-* (2,0) -> 5 seconds duration, +5%ARM
-* (2,1) -> 6 seconds duration, +5%ARM
-* (2,2) -> 7 seconds duration
-* (2,3) -> 8 seconds duration
-* (2,4) -> 9 seconds duration
-* (3,0) -> 6 seconds duration, +10%ARM
-* (3,1) -> 7 seconds duration, +10%ARM
-* (3,2) -> 8 seconds duration
-* (3,3) -> 9 seconds duration
-* (4,0) -> 7 seconds duration, +15%ARM
-* (4,1) -> 8 seconds duration, +15%ARM
-* (4,2) -> 9 seconds duration
+* (1,0) -> 4 seconds duration, +5%ARM
+* (1,1) -> 5 seconds duration, +5%ARM
+* (1,2) -> 6 seconds duration, +5%ARM
+* (1,3) -> 7 seconds duration, +5%ARM
+* (1,4) -> 8 seconds duration, +5%ARM
+* (1,5) -> 9 seconds duration, +5%ARM
+* (2,0) -> 5 seconds duration, +10%ARM
+* (2,1) -> 6 seconds duration, +10%ARM
+* (2,2) -> 7 seconds duration, +10%ARM
+* (2,3) -> 8 seconds duration, +10%ARM
+* (2,4) -> 9 seconds duration, +10%ARM
+* (3,0) -> 6 seconds duration, +15%ARM
+* (3,1) -> 7 seconds duration, +15%ARM
+* (3,2) -> 8 seconds duration, +15%ARM
+* (3,3) -> 9 seconds duration, +15%ARM
+* (4,0) -> 7 seconds duration, +20%ARM
+* (4,1) -> 8 seconds duration, +20%ARM
+* (4,2) -> 9 seconds duration, +20%ARM
 * (5,0) -> 8 seconds duration, + 20%ARM, +10%MR
 * (5,1) -> 9 seconds duration, + 20%ARM, +10%MR
 ## Equipment override
