@@ -45,6 +45,13 @@ Bonuses are described next based on equipment levels:
 * (2,2) -> Increases MS after cast on 30% on 3 seconds, +20DMG
 * (2,3) -> Increases MS after cast on 30% on 1 seconds, +30DMG
 * (2,4) -> Increases MS after cast on 20% on 1 seconds, +35DMG
+* (3,0) -> Increases MS after cast on 35% on 3 seconds
+* (3,1) -> Increases MS after cast on 35% on 3 seconds, +10DMG
+* (3,2) -> Increases MS after cast on 30% on 3 seconds, +15DMG
+* (3,3) -> Increases MS after cast on 30% on 2 seconds, +20DMG
+* (4,0) -> Increases MS after cast on 50% on 4 seconds
+* (4,1) -> Increases MS after cast on 50% on 4 seconds, +10DMG
+* (4,2) -> Increases MS after cast on 50% on 3 seconds, +15DMG
 ## Equipment override
 Archer can replace his equipment by the given item types:
 - Bows
