@@ -25,7 +25,7 @@ Spearman has two styles of combat: double-edged spear or classic. Double edged p
 - Level 5: +60 DMG
 ## Skill
 ### Circle swing
-Swings his spear around dealing damage to all enemies in AR and throwing them back. Each level of double-edged increases chance of casting ability twice. Each level of mid-range combat increases throwback distance. 6 points can be spent into equipment upgrade.
+Swings his spear around dealing damage to all enemies in AR and throwing them back. Each level of double-edged increases chance of do damage 2 times to each enemy. Each level of mid-range combat increases throwback distance. 6 points can be spent into equipment upgrade.
 Bonuses are described next based on equipment levels:
 (Mid-range level, Long-range level)
 * (0,0) -> 0% chance of double swing, 0m throwback distance
