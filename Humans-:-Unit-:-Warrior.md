@@ -9,8 +9,8 @@ Armored unit that equipped with a two-handed longsword. Mainly specializes to so
 * AR: 2
 * DMG: 50
 * MANA: 50
-## Equipment table
-Human warrior equipment table is based on two pillars: offence and defence. Player can spend up to 6 points in human warrior upgrades.
+## Skills
+Human warrior skills is based on two pillars: offence and defence. Player can spend up to 6 points in human warrior upgrades.
 ### Defence
 - Level 1: +50HP, +10%ARM, -.5MS
 - Level 2: +75HP, +20%ARM, -1MS
