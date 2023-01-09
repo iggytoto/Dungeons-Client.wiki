@@ -9,8 +9,8 @@ Ranged unit specializes on dealing damage to enemy team. Can balance between lon
 * AR: 10
 * DMG: 35
 * MANA: 75
-## Equipment table
-Human archers equipment is based on two different approaches to battle: mid-range and high-range combat. Also, equipment can be upgraded to use fire arrows and poisonous arrows. Up to 6 points can be spent to equipment tree of archer.
+## Skillstable
+Human archers skills is based on two different approaches to battle: mid-range and high-range combat. Also, equipment can be upgraded to use fire arrows and poisonous arrows. Up to 6 points can be spent to equipment tree of archer.
 ### Mid-range combat
 - Level 1: +50%AS, +.25MS
 - Level 2: +75%AS, +.5MS
@@ -28,7 +28,7 @@ Human archers equipment is based on two different approaches to battle: mid-rang
 ## Skill
 ### Triple shot
 Shot 3 arrows at 3 random different targets. 
-Bonuses are described next based on equipment levels:
+Bonuses are described next based on skills levels:
 (Mid-range level, Long-range level)
 * (0,0) -> 
 * (0,1) -> +25DMG
