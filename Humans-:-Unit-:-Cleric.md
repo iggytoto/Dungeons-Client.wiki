@@ -9,8 +9,8 @@ Ranged support unit specializes to debuff enemies or buff allies.
 * AR: 10
 * DMG: 25
 * MANA: 150
-## Equipment table
-Clerics are support units can be balanced between support allies or debuff of enemies. While discipline increases magic power of the cleric it has a choice of various additional equipment options. 6 skill points allowed to spare.
+## Skills table
+Clerics are support units can be balanced between support allies or debuff of enemies. While discipline increases magic power of the cleric it has a choice of various additional skill options. 6 skill points allowed to spare.
 ### Discipline
 - Level 1: +33% increased mana gain
 - Level 2: +50% increased mana gain
