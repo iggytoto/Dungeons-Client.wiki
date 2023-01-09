@@ -9,7 +9,7 @@ Close combat utility unit. Has extended attack range and a quick attack speed bu
 * AR: 4
 * DMG: 40
 * MANA: 75
-## Equipment table
+## Skills table
 Spearman has two styles of combat: double-edged spear or classic. Double edged provides reduction in attack range but allows spearman to provide additional attack. Classic spear improvement provides damage and attack speed buff.
 ### Double-edge
 - Level 1: 20% chance to reset attack cooldown
@@ -26,7 +26,7 @@ Spearman has two styles of combat: double-edged spear or classic. Double edged p
 ## Skill
 ### Circle swing
 Swings his spear around dealing damage to all enemies in AR and throwing them back. Each level of double-edged increases chance of do damage 2 times to each enemy. Each level of mid-range combat increases throwback distance. 6 points can be spent into equipment upgrade.
-Bonuses are described next based on equipment levels:
+Bonuses are described next based on skills levels:
 (Mid-range level, Long-range level)
 * (0,0) -> 0% chance of double swing, 0m throwback distance
 * (0,1) -> 0% chance of double swing, .5m throwback distance
