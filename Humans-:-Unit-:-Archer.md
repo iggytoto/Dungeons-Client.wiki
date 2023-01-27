@@ -1,6 +1,9 @@
-# Human warrior
+# Human archer
 Ranged unit specializes on dealing damage to enemy team. Can balance between long range damage and mid range trickster.
+
+***
 ![HumanArcherImage1to2](https://user-images.githubusercontent.com/20386676/215023639-cbcc23b5-b74c-4b6f-b6dd-75b54a382ca9.png)
+***
 
 ## Base stats
 * HP: 50
@@ -13,7 +16,7 @@ Ranged unit specializes on dealing damage to enemy team. Can balance between lon
 * MANA: 75
 
 ## Skillstable
-Human archers skills is based on two different approaches to battle: mid-range and high-range combat. Also, equipment can be upgraded to use fire arrows and poisonous arrows. Up to 6 points can be spent to equipment tree of archer.
+Human archers skills is based on two different approaches to battle: mid-range and high-range combat. Also, equipment can be upgraded to use fire arrows and poisonous arrows. Up to 6 points can be spent to skill tree of archer.
 
 ### Mid-range combat
 - Level 1: +50%AS, +.25MS
